@@ -1,10 +1,3 @@
 ## View Poster Above
-      
-##                                            ^
-                                              |
-                                              |
-                                              |
-                                              |
-                                              |
                                             
 
